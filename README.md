@@ -1,5 +1,7 @@
 # E-Commerce Sales Analysis
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vanshcraft/ecommerce-sales-analysis/blob/main/run_analysis.ipynb)
+
 End-to-end analysis of 15,000 e-commerce orders (January 2023 to December 2024): data cleaning in **Python**, business queries in **SQL Server**, and an interactive **Power BI** dashboard.
 
 ![E-Commerce Sales Dashboard](images/dashboard.png)
